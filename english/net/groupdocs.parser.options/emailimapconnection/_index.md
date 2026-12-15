@@ -3,7 +3,7 @@ title: EmailImapConnection
 second_title: GroupDocs.Parser for .NET API Reference
 description: Represents the email connection information for IMAP protocol.
 type: docs
-weight: 250
+weight: 270
 url: /net/groupdocs.parser.options/emailimapconnection/
 ---
 

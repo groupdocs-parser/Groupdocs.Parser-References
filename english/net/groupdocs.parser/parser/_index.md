@@ -56,6 +56,8 @@ public sealed class Parser : IDisposable
 | [GetBarcodes](../../groupdocs.parser/parser/getbarcodes#getbarcodes_3)(int) | Extracts barcodes from the document page. |
 | [GetBarcodes](../../groupdocs.parser/parser/getbarcodes#getbarcodes_4)(int, BarcodeOptions) | Extracts barcodes from the document page using customization options. |
 | [GetContainer](../../groupdocs.parser/parser/getcontainer)() | Extracts a container object from the document to work with formats that contain attachments, ZIP archives etc. |
+| [GetContent](../../groupdocs.parser/parser/getcontent#getcontent)(ContentOptions) | Extracts a document content. |
+| [GetContent](../../groupdocs.parser/parser/getcontent#getcontent_1)(int, ContentOptions) | Extracts a content from the document page. |
 | [GetDocumentInfo](../../groupdocs.parser/parser/getdocumentinfo)() | Returns the general information about the document. |
 | [GetFormattedText](../../groupdocs.parser/parser/getformattedtext#getformattedtext)(FormattedTextOptions) | Extracts a formatted text from the document. |
 | [GetFormattedText](../../groupdocs.parser/parser/getformattedtext#getformattedtext_1)(int, FormattedTextOptions) | Extracts a formatted text from the document page. |

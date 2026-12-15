@@ -3,7 +3,7 @@ title: SupportLevel
 second_title: GroupDocs.Parser for .NET API Reference
 description: Specifies the feature support level.
 type: docs
-weight: 650
+weight: 670
 url: /net/groupdocs.parser.options/supportlevel/
 ---
 

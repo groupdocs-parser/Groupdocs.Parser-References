@@ -5,7 +5,8 @@ weight: 10
 url: /net/
 description: GroupDocs.Parser for .NET API References contain examples, code snippets, and API documentation. It provides namespaces, classes, interfaces, and other API details.
 is_root: true
-version: "26.10"
+version: "26.12"
+staged_at: "2026-12-15T14:55:43Z"
 ---
 
 ## Namespaces

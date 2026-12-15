@@ -3,7 +3,7 @@ title: FileTypeFeatureSupport
 second_title: GroupDocs.Parser for .NET API Reference
 description: Represents product feature support information for a specific file type.
 type: docs
-weight: 350
+weight: 370
 url: /net/groupdocs.parser.options/filetypefeaturesupport/
 ---
 

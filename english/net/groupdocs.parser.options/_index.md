@@ -15,6 +15,7 @@ The namespace provides classes to specify additional options when parsing data f
 | --- | --- |
 | [AdjustmentFieldsOptions](./adjustmentfieldsoptions) | Provides the options which are used to generate the adjustment fields. |
 | [BarcodeOptions](./barcodeoptions) | Provides the options which are used for barcode extraction. |
+| [ContentOptions](./contentoptions) | Provides the options which are used for content extraction. |
 | [CreatePageStream](./createpagestream) | Represents a method that returns a stream to write page preview data. |
 | [DocumentInfo](./documentinfo) | Represents the document information. |
 | [EmailConnection](./emailconnection) | Represents the email connection information. |
@@ -61,6 +62,7 @@ The namespace provides classes to specify additional options when parsing data f
 
 | Enumeration | Description |
 | --- | --- |
+| [ContentFormat](./contentformat) | Defines a content extraction format. |
 | [FileFormat](./fileformat) | Defines a type of the file. |
 | [FileTypeDetectionMode](./filetypedetectionmode) | Defines a mode of the file type detection. |
 | [FormatFamily](./formatfamily) | Groups file types into families for documentation and feature matrices. |

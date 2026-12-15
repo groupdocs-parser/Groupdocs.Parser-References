@@ -3,7 +3,7 @@ title: FileFormat
 second_title: GroupDocs.Parser for .NET API Reference
 description: Defines a type of the file.
 type: docs
-weight: 310
+weight: 330
 url: /net/groupdocs.parser.options/fileformat/
 ---
 

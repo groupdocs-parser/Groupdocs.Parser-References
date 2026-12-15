@@ -3,7 +3,7 @@ title: ExternalResourceHandler
 second_title: GroupDocs.Parser for .NET API Reference
 description: Provides a handler for external resources loading.
 type: docs
-weight: 270
+weight: 290
 url: /net/groupdocs.parser.options/externalresourcehandler/
 ---
 

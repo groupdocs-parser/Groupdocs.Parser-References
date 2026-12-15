@@ -3,7 +3,7 @@ title: FeatureSupport
 second_title: GroupDocs.Parser for .NET API Reference
 description: Represents support information for a specific product feature.
 type: docs
-weight: 300
+weight: 320
 url: /net/groupdocs.parser.options/featuresupport/
 ---
 

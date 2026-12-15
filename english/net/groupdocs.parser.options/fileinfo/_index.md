@@ -3,7 +3,7 @@ title: FileInfo
 second_title: GroupDocs.Parser for .NET API Reference
 description: Represents the file information.
 type: docs
-weight: 320
+weight: 340
 url: /net/groupdocs.parser.options/fileinfo/
 ---
 

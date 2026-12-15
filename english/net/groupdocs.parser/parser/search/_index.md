@@ -3,7 +3,7 @@ title: Search
 second_title: GroupDocs.Parser for .NET API Reference
 description: Searches a keyword in the document.
 type: docs
-weight: 250
+weight: 260
 url: /net/groupdocs.parser/parser/search/
 ---
 

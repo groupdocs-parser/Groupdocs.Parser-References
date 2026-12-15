@@ -3,7 +3,7 @@ title: ProductFeature
 second_title: GroupDocs.Parser for .NET API Reference
 description: Specifies GroupDocs.Parser product features that can be supported by a file type.
 type: docs
-weight: 610
+weight: 630
 url: /net/groupdocs.parser.options/productfeature/
 ---
 

@@ -3,7 +3,7 @@ title: FileTypeDetectionMode
 second_title: GroupDocs.Parser for .NET API Reference
 description: Defines a mode of the file type detection.
 type: docs
-weight: 340
+weight: 360
 url: /net/groupdocs.parser.options/filetypedetectionmode/
 ---
 

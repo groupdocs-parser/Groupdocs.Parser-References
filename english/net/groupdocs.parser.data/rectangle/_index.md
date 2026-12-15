@@ -3,7 +3,7 @@ title: Rectangle
 second_title: GroupDocs.Parser for .NET API Reference
 description: Represents a rectangular area.
 type: docs
-weight: 940
+weight: 960
 url: /net/groupdocs.parser.data/rectangle/
 ---
 

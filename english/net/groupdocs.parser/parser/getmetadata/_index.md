@@ -3,7 +3,7 @@ title: GetMetadata
 second_title: GroupDocs.Parser for .NET API Reference
 description: Extracts metadata from the document.
 type: docs
-weight: 140
+weight: 150
 url: /net/groupdocs.parser/parser/getmetadata/
 ---
 

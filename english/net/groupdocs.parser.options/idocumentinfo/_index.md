@@ -3,7 +3,7 @@ title: IDocumentInfo
 second_title: GroupDocs.Parser for .NET API Reference
 description: Represents the document information.
 type: docs
-weight: 400
+weight: 420
 url: /net/groupdocs.parser.options/idocumentinfo/
 ---
 

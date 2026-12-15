@@ -3,7 +3,7 @@ title: GetHighlight
 second_title: GroupDocs.Parser for .NET API Reference
 description: Extracts a highlight from the document.
 type: docs
-weight: 110
+weight: 120
 url: /net/groupdocs.parser/parser/gethighlight/
 ---
 

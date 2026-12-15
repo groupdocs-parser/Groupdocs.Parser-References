@@ -3,7 +3,7 @@ title: GetHyperlinks
 second_title: GroupDocs.Parser for .NET API Reference
 description: Extracts hyperlinks from the document.
 type: docs
-weight: 120
+weight: 130
 url: /net/groupdocs.parser/parser/gethyperlinks/
 ---
 

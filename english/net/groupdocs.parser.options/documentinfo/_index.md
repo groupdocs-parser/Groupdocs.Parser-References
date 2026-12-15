@@ -3,7 +3,7 @@ title: DocumentInfo
 second_title: GroupDocs.Parser for .NET API Reference
 description: Represents the document information.
 type: docs
-weight: 220
+weight: 240
 url: /net/groupdocs.parser.options/documentinfo/
 ---
 

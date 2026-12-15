@@ -3,7 +3,7 @@ title: FormatFamily
 second_title: GroupDocs.Parser for .NET API Reference
 description: Groups file types into families for documentation and feature matrices.
 type: docs
-weight: 360
+weight: 380
 url: /net/groupdocs.parser.options/formatfamily/
 ---
 

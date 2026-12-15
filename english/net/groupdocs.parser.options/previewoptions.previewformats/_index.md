@@ -3,7 +3,7 @@ title: PreviewOptions.PreviewFormats
 second_title: GroupDocs.Parser for .NET API Reference
 description: Represents supported preview formats.
 type: docs
-weight: 1020
+weight: 1040
 url: /net/groupdocs.parser.options/previewoptions.previewformats/
 ---
 
